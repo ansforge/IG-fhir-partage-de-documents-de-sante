@@ -46,12 +46,12 @@ La publication simplifiée est une simple requête HTTP POST d'une ressource Doc
 * author MS
 * author ^short = "Personnes physiques ou morales et/ou les dispositifs auteurs d'un document."
 * author 1..
-* author only Reference(AsPractitionerRoleProfile or AsPractitionerProfile or AsOrganizationProfile or Device or FRCorePatientProfile or FRCoreRelatedPersonProfile) 
+* author only Reference(AsPractitionerRoleProfile or FRCorePractitionerProfile or AsOrganizationProfile or Device or FRCorePatientProfile or FRCoreRelatedPersonProfile) 
 
 
 * authenticator MS
 * authenticator ^short = "Cet attribut représente l’acteur validant le document et prenant la responsabilité du contenu médical de celui-ci. Il peut s’agir de l’auteur du document si celui-ci est une personne et s’il endosse la responsabilité du contenu médical de ses documents."
-* authenticator only Reference(AsPractitionerProfile or AsPractitionerRoleProfile or AsOrganizationProfile)
+* authenticator only Reference(AsPractitionerRoleProfile or FRCorePractitionerProfile or AsOrganizationProfile)
 
 // relatesTo porte le remplacement d'un document existant (cf. IHE MHD Simplified Publish [ITI-105] : relatesTo.code "replaces" + relatesTo.target vers le document remplacé,
 // qui passe alors au statut "superseded"). Alignement avec la contrainte équivalente du profil PDSm_ComprehensiveDocumentReference.
