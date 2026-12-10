@@ -34,3 +34,4 @@ jobs:
           generate_testscript: "false"
           generate_plantuml: "false"
           container_mode: "true"
+          trust_template: "https://github.com/ansforge/interop-IG-style"
