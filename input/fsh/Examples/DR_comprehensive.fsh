@@ -19,13 +19,15 @@ Usage: #example
 
 * date = "2025-04-29T12:00:00+01:00"
 
+* custodian = Reference(org-example)
+
 * author = Reference(practitionerrole-example)
 
 * authenticator = Reference(org-example)
 
 * description = "Compte rendu d’hospitalisation suite à une chirurgie."
 
-* securityLabel = https://mos.esante.gouv.fr/NOS/TRE_A07-StatusVisibiliteDocument/FHIR/TRE-A07-StatusVisibiliteDocument#N "Normal"
+* securityLabel[confidentiality] = http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N "Normal"
 
 * content[0].attachment.contentType = #application/pdf
 * content[0].attachment.language = #fr-FR

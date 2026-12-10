@@ -40,18 +40,22 @@ Description: "Profil contenant les métadonnées du document ainsi que le lien v
 * subject MS
 * subject ^short = "Référence vers le patient concerné par le document. Cette même ressource est référencée depuis context.sourcePatientInfo."
 
+* custodian 1..
+* custodian ^short = "Organisme responsable de la gestion du document. Dans le cadre XDS, il s'agit d'une information transmise dans le VIHF."
+* custodian ^definition = "Correspond à l’organisation responsable de la conservation, de la maintenance et/ou de l’accès au document, et non nécessairement à l’auteur ou à l’hébergeur technique."
 * date MS
 * date ^short = "Représente la date de création de la ressource DocumentReference dans FHIR"
+* date 1..
 
 * author MS // Author contained dans le profil MHD
 * author ^short = "Personnes physiques ou morales et/ou les dispositifs auteurs d'un document."
 * author 1..
-* author only Reference(AsPractitionerRoleProfile or Device or FRCorePatientProfile)
+* author only Reference(FRCorePractitionerProfile or AsPractitionerRoleProfile or Device or FRCorePatientProfile)
 
-* authenticator MS // Authenticator contained dans le profil MHD
-* authenticator 1..
-* authenticator ^short = "Cet attribut représente l’acteur validant le document et prenant la responsabilité du contenu médical de celui-ci. Il peut s’agir de l’auteur du document si celui-ci est une personne et s’il endosse la responsabilité du contenu médical de ses documents. Si l’auteur est un dispositif, cet attribut doit représenter la personne responsable de l’action effectuée par le dispositif. Pour les documents d’expression personnelle du patient, cet attribut fait référence au patient." 
-* authenticator only Reference(AsPractitionerRoleProfile or AsOrganizationProfile)
+
+* authenticator MS
+* authenticator ^short = "Cet attribut représente l’acteur validant le document et prenant la responsabilité du contenu médical de celui-ci. Il peut s’agir de l’auteur du document si celui-ci est une personne et s’il endosse la responsabilité du contenu médical de ses documents."
+* authenticator only Reference(FRCorePractitionerProfile or AsPractitionerRoleProfile or AsOrganizationProfile)
 
 * relatesTo MS
 * relatesTo ^definition = "Cardinalité contrainte à [1..1] lorsque le flux envoyé correspond au remplacement d’un document."
@@ -64,12 +68,23 @@ Description: "Profil contenant les métadonnées du document ainsi que le lien v
 * relatesTo.target obeys constr-bind-relatesToTarget
 
 * description MS
-* description ^short = "Commentaire associé au document."
+* description ^short = "Description du document source, lisible par l'homme, correspondant au commentaire associé au document"
 
-* securityLabel obeys constr-bind-securityLabel
-//* securityLabel from https://mos.esante.gouv.fr/NOS/JDV_J08-XdsConfidentialityCode-CISIS/FHIR/JDV-J08-XdsConfidentialityCode-CISIS (required)
-// Pb : JDV de base par FHIR extensible
+* securityLabel ^slicing.discriminator.type = #value
+* securityLabel ^slicing.discriminator.path = "$this"
+* securityLabel ^slicing.rules = #open
+* securityLabel ^slicing.description = "Slice sur securityLabel pour distinguer le niveau de confidentialité (U, L, M, N, R, V) du statut de visibilité (MASQUE_PS, INVISIBLE_PATIENT, etc...) : chaque slice est discriminée par son required binding sur un ValueSet fermé (v3-ConfidentialityClassification pour confidentiality, JDV_J110-StatutVisibiliteDocument-CISIS pour visibilityStatus)"
 * securityLabel ^short = "Contient les informations définissant le niveau de confidentialité d'un document."
+
+* securityLabel contains confidentiality 1..1 and visibilityStatus 0..*
+
+* securityLabel[confidentiality] MS
+* securityLabel[confidentiality] ^short = "Niveau de confidentialité standard du document (Normal, Restreint, Très restreint, ...). En l'absence d'information de confidentialité disponible, la valeur par défaut à utiliser est N (Normal), conformément à ce qui est déjà pratiqué aujourd'hui pour les documents CDA. L'ensemble des codes est autorisé pour permettre un usage large de PDSm."
+* securityLabel[confidentiality] from http://terminology.hl7.org/ValueSet/v3-Confidentiality (required)
+
+* securityLabel[visibilityStatus] MS
+* securityLabel[visibilityStatus] ^short = "Statut de visibilité du document (invisible patient, invisible représentants légaux, masqué PS, etc...)."
+* securityLabel[visibilityStatus] from $JDV-J110-StatutVisibiliteDocument-CISIS (required)
 
 // ###########
 // # CONTENT #
@@ -170,12 +185,6 @@ Severity:    #error
 Invariant:  constr-bind-relatesToTarget
 Description: "Référence contrainte au profil PDSm_ComprehensiveDocumentReference"
 // Expression:       "f:relatesTo/f:target"
-Severity:    #error
-
-
-Invariant: constr-bind-securityLabel
-Description: "Les codes pour cet élément doivent provenir du ValueSet spécifié par le standard. Lorsqu’aucun code ne correspond au concept recherché, un code provenant de la terminologie de référence TRE_A07-StatusVisibiliteDocument, OID : 1.2.250.1.213.1.1.4.13 peut être utilisé."
-// Expression:       "f:securityLabel"
 Severity:    #error
 
 Invariant: constr-bind-attachmenturl

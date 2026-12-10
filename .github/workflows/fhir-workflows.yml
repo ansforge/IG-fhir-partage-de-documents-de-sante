@@ -3,11 +3,23 @@ on:
   workflow_call:
   push:
   workflow_dispatch:
+
+# Annule tout run ci-build précédent encore en cours sur la même branche/PR
+# dès qu'un nouveau push arrive, pour économiser des minutes GitHub Actions.
+concurrency:
+  group: ci-build-${{ github.workflow }}-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   run-sushi-tests_gitHubPages:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/ansforge/fhir-ig-builder:latest
+    # Sérialise les écritures sur gh-pages entre branches (groupe distinct de la concurrency: ci-dessus, scopée par branche/PR).
+    concurrency:
+      group: gh-pages-${{ github.repository }}
+      cancel-in-progress: false
+      queue: max
     steps:
       - uses: actions/checkout@v3
         with:
@@ -22,4 +34,4 @@ jobs:
           generate_testscript: "false"
           generate_plantuml: "false"
           container_mode: "true"
-          timing: "true"
+          trust_template: "https://github.com/ansforge/interop-IG-style"
