@@ -75,13 +75,15 @@ Usage: #inline
 
 * date = "2025-06-01T12:00:00+01:00"
 
+* custodian = Reference(org-auth-replace)
+
 * author = Reference(pr-auteur-replace)
 
 * authenticator = Reference(org-auth-replace)
 
 * description = "Compte rendu de consultation - version de remplacement"
 
-* securityLabel = https://mos.esante.gouv.fr/NOS/TRE_A07-StatusVisibiliteDocument/FHIR/TRE-A07-StatusVisibiliteDocument#N "Normal"
+* securityLabel[confidentiality] = http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N "Normal"
 
 * content[0].attachment.contentType = #application/pdf
 * content[0].attachment.language = #fr-FR
@@ -131,6 +133,8 @@ Usage: #inline
 
 * contained[0] = pr-auteur-replace
 
+* identifier[uniqueId].value = "urn:uuid:88888888-8888-4888-8888-888888888888"
+
 * extension[designationType].valueCodeableConcept = https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-SecteurActivite#SA01 "Etablissement public de santé"
 
 * extension[ihe-sourceId].valueIdentifier.system = "urn:oid:1.2.250.1.213.1.1.1"
@@ -163,8 +167,9 @@ Usage: #example
 * masterIdentifier.system = "urn:ietf:rfc:3986"
 * masterIdentifier.value = "urn:uuid:44444444-4444-4444-8444-444444444444"
 
-* contained[0] = practitionerrole-example
-* contained[1] = org-example
+* contained[0] = pr-auteur-replace
+* contained[1] = org-auth-replace
+* contained[2] = patient-local-replace
 
 * status = #superseded
 
@@ -176,13 +181,15 @@ Usage: #example
 
 * date = "2025-01-01T10:00:00+01:00"
 
-* author = Reference(practitionerrole-example)
+* custodian = Reference(org-auth-replace)
 
-* authenticator = Reference(org-example)
+* author = Reference(pr-auteur-replace)
+
+* authenticator = Reference(org-auth-replace)
 
 * description = "Compte rendu de consultation - version initiale (remplacée)"
 
-* securityLabel = https://mos.esante.gouv.fr/NOS/TRE_A07-StatusVisibiliteDocument/FHIR/TRE-A07-StatusVisibiliteDocument#N "Normal"
+* securityLabel[confidentiality] = http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N "Normal"
 
 * content[0].attachment.contentType = #application/pdf
 * content[0].attachment.language = #fr-FR
@@ -201,7 +208,8 @@ Usage: #example
 
 * context.practiceSetting = https://mos.esante.gouv.fr/NOS/TRE_A01-CadreExercice/FHIR/TRE-A01-CadreExercice#ETABLISSEMENT "Etablissement de santé"
 
-* context.sourcePatientInfo = Reference(fr-patient-123)
+// Snapshot local du patient (aggregation = contained, obligatoire dans MHD)
+* context.sourcePatientInfo = Reference(patient-local-replace)
 
 
 // --- Bundle complet ---

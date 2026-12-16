@@ -8,7 +8,9 @@ Usage: #example
 * masterIdentifier.system = "urn:ietf:rfc:3986"
 * masterIdentifier.value = "urn:uuid:12345678-abcd-1234-abcd-1234567890ab"
 
-* contained = practitioner-example
+* contained[0] = practitionerrole-example
+* contained[1] = org-example
+* contained[2] = patient-local-example
 * status = #current
 
 
@@ -44,4 +46,4 @@ Usage: #example
 * context.facilityType = https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-SecteurActivite#SA01 "Etablissement public de santé"
 * context.practiceSetting = https://mos.esante.gouv.fr/NOS/TRE_A01-CadreExercice/FHIR/TRE-A01-CadreExercice#ETABLISSEMENT "Etablissement de santé"
 
-* context.sourcePatientInfo = Reference(fr-patient-123)
+* context.sourcePatientInfo = Reference(patient-local-example)

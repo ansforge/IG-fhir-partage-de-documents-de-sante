@@ -71,8 +71,7 @@ Usage: #example
 Instance: practitionerrole-example
 InstanceOf: PractitionerRole
 Usage: #example
-* meta.versionId = "1"
-* meta.lastUpdated = "2025-04-28T18:19:34.908+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner-role"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-practitionerrole"
@@ -94,8 +93,7 @@ Usage: #example
 * meta.extension.url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-data-trace"
 * meta.extension.extension.url = "systeme-information"
 * meta.extension.extension.valueCode = #CG
-* meta.versionId = "1"
-* meta.lastUpdated = "2025-04-28T19:35:45.507+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-organization"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-organization"
@@ -147,6 +145,19 @@ Usage: #example
 * extension[$patient-birthPlace].valueAddress.extension[$fr-core-address-insee-code].valueCoding.system = $TRE-R13-CommuneOM
 * extension[$patient-birthPlace].valueAddress.extension[$fr-core-address-insee-code].valueCoding.code = #75056
 
+
+// Patient tel que connu du producteur (snapshot local), contained dans DocumentReference.context.sourcePatientInfo
+// (aggregation = contained imposée par IHE MHD Comprehensive DocumentReference)
+Instance: patient-local-example
+InstanceOf: FRCorePatientProfile
+Usage: #inline
+* identifier[0].system = "urn:oid:1.2.250.1.213.1.4.8"
+* identifier[0].value = "180017505600103"
+* name[0].use = #official
+* name[0].family = "Claire"
+* name[0].given = "Martin"
+* gender = #male
+* birthDate = "1980-01-15"
 
 
 Instance: 6789
