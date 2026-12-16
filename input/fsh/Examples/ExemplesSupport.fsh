@@ -26,7 +26,7 @@ Alias: $fr-core-cs-v2-0445 = https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v
 Instance: practitioner-example
 InstanceOf: Practitioner
 Usage: #example
-* meta.lastUpdated = "2025-04-28T18:19:26.335+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-practitioner"

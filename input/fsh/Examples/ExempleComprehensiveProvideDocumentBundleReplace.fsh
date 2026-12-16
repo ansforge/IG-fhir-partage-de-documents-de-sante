@@ -2,16 +2,22 @@
 // BUNDLE PDSm ITI-65 : exemple de remplacement de document
 // ==========================================================
 
-// --- PractitionerRole (contained dans DocumentReference et SubmissionSet) ---
+// --- Practitioner auteur (contained dans les DocumentReference et le SubmissionSet) ---
 
-Instance: pr-auteur-replace
-InstanceOf: PractitionerRole
+Instance: pract-auteur-replace
+InstanceOf: Practitioner
 Usage: #inline
-* meta.profile[0] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-practitionerrole"
-* meta.profile[+] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner-role"
-* identifier.system = "https://rpps.esante.gouv.fr"
-* identifier.value = "1011848351"
+* meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner"
+* meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-practitioner"
+* identifier.use = #official
+* identifier.type = https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203#IDNPS
+* identifier.system = "urn:oid:1.2.250.1.71.4.2.1"
+* identifier.value = "810101201234"
 * active = true
+* name.family = "Leclerc"
+* name.given = "Sophie"
+* name.prefix = "MME"
+* name.suffix = "DR"
 
 
 // --- Organization (contained dans DocumentReference) ---
@@ -61,7 +67,7 @@ Usage: #inline
 * masterIdentifier.system = "urn:ietf:rfc:3986"
 * masterIdentifier.value = "urn:uuid:55555555-5555-4555-8555-555555555555"
 
-* contained[0] = pr-auteur-replace
+* contained[0] = pract-auteur-replace
 * contained[1] = org-auth-replace
 * contained[2] = patient-local-replace
 
@@ -77,7 +83,7 @@ Usage: #inline
 
 * custodian = Reference(org-auth-replace)
 
-* author = Reference(pr-auteur-replace)
+* author = Reference(pract-auteur-replace)
 
 * authenticator = Reference(org-auth-replace)
 
@@ -131,7 +137,7 @@ Instance: submissionset-doc-replace
 InstanceOf: PDSm_SubmissionSetComprehensive
 Usage: #inline
 
-* contained[0] = pr-auteur-replace
+* contained[0] = pract-auteur-replace
 
 * identifier[uniqueId].value = "urn:uuid:88888888-8888-4888-8888-888888888888"
 
@@ -149,7 +155,7 @@ Usage: #inline
 
 * subject = Reference(fr-patient-123)
 
-* source = Reference(pr-auteur-replace)
+* source = Reference(pract-auteur-replace)
 
 // Référence par fullUrl urn:uuid pour cohérence avec l'entrée du bundle
 * entry[0].item.reference = "urn:uuid:55555555-5555-4555-8555-555555555555"
@@ -167,7 +173,7 @@ Usage: #example
 * masterIdentifier.system = "urn:ietf:rfc:3986"
 * masterIdentifier.value = "urn:uuid:44444444-4444-4444-8444-444444444444"
 
-* contained[0] = pr-auteur-replace
+* contained[0] = pract-auteur-replace
 * contained[1] = org-auth-replace
 * contained[2] = patient-local-replace
 
@@ -183,7 +189,7 @@ Usage: #example
 
 * custodian = Reference(org-auth-replace)
 
-* author = Reference(pr-auteur-replace)
+* author = Reference(pract-auteur-replace)
 
 * authenticator = Reference(org-auth-replace)
 

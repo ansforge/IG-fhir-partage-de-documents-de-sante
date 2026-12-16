@@ -60,7 +60,7 @@ Description: "Profil du lot de soumission dérivé de la ressource List et du pr
 * date ^short = "Représente la date et heure de soumission."
 
 * source 1.. // Source est contained dans le profil MHD
-* source only Reference(AsPractitionerRoleProfile or Device or FRCorePatientProfile) 
+* source only Reference(FRCorePractitionerProfile or AsPractitionerRoleProfile or Device or FRCorePatientProfile)
 * source ^short = "Représente l'auteur du lot de soumission. Si l'auteur est une organisation, utiliser l'extension authorOrg. Si l’auteur est une personne physique ou un dispositif, utiliser l’attribut source.reference ." 
 
 // Extension from MHD https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-authorOrg
@@ -92,6 +92,7 @@ Source:   PDSm_SubmissionSetComprehensive
 Id:       specmetier-to-PDSmSubmissionSetComprehensive
 Title:    "Spécification métier vers le profil PDSm_SubmissionSetComprehensive"
 * -> "LotDeSoumission"
+* source -> "auteur : [1..1] Identifiant"
 * source.extension[ihe-authorOrg] -> "auteur : [1..1] Identifiant"
 * extension[isArchived] -> "statut : [1..1] Code"
 * status -> "statut : [1..1] Code"

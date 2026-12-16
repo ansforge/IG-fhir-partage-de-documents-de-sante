@@ -8,7 +8,7 @@ Usage: #example
 * masterIdentifier.system = "urn:ietf:rfc:3986"
 * masterIdentifier.value = "urn:uuid:12345678-abcd-1234-abcd-1234567890ab"
 
-* contained[0] = practitionerrole-example
+* contained[0] = practitioner-example
 * contained[1] = org-example
 * contained[2] = patient-local-example
 * status = #current
@@ -23,7 +23,7 @@ Usage: #example
 
 * custodian = Reference(org-example)
 
-* author = Reference(practitionerrole-example)
+* author = Reference(practitioner-example)
 
 * authenticator = Reference(org-example)
 
