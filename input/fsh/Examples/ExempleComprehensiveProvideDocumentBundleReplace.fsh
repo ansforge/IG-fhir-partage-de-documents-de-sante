@@ -1,5 +1,6 @@
 // ==========================================================
 // BUNDLE PDSm ITI-65 : exemple de remplacement de document
+// Exemples générés à l'aide de l'IA
 // ==========================================================
 
 // --- Practitioner auteur (contained dans les DocumentReference et le SubmissionSet) ---
@@ -166,7 +167,7 @@ Usage: #inline
 
 Instance: doc-old
 InstanceOf: PDSm_ComprehensiveDocumentReference
-Title: "Exemple de DocumentReference existant - cible du remplacement"
+Title: "Exemple de DocumentReference existant - cible du remplacement (généré à l'aide de l'IA)"
 Description: "Fiche de document existante sur le serveur qui sera remplacée."
 Usage: #example
 
@@ -222,7 +223,7 @@ Usage: #example
 
 Instance: bundle-exemple-comprehensiveprovidedocument-replace
 InstanceOf: PDSm_ComprehensiveProvideDocumentBundle
-Title: "Exemple de bundle ComprehensiveProvideDocument pour PDSm dans le contexte d'un remplacement de document"
+Title: "Exemple de bundle ComprehensiveProvideDocument pour PDSm dans le contexte d'un remplacement de document (généré à l'aide de l'IA)"
 Description: "Exemple illustratif du remplacement de Document conforme au profil PDSm_ComprehensiveDocumentReference et à ITI-65 :
 
 * un document existant (DocumentReference/doc-old) est remplacé

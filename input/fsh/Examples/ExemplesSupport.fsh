@@ -118,6 +118,7 @@ Usage: #example
 
 Instance: fr-patient-123
 InstanceOf: FRCorePatientINSProfile
+Description: "Patient avec identité INS qualifiée (généré à l'aide de l'IA)"
 Usage: #example
 
 // Matricule INS (NIR) — traits stricts obligatoires de l'INS (art. R.1111-8-6 CSP)
