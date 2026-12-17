@@ -15,7 +15,14 @@ Les corrections à apporter à la ressource peuvent être communiquées de trois
 * [XML patch](https://datatracker.ietf.org/doc/html/rfc5261) (status : Proposed standard),
 * [FHIRPath Patch utilisant la ressource Parameters](https://www.hl7.org/fhir/R4/fhirpatch.html) (niveau de maturité : 2).
 
-A noter que la méthode JSON patch est mature et plus adaptée à un usage en mobilité.
+Le choix de la méthode de patch est à la discrétion de l'implémenteur du producteur de documents. Afin de garantir l'interopérabilité, le gestionnaire de partage de documents doit prendre en charge les trois méthodes. Les formats acceptés sont déclarés dans l'élément `patchFormat` de son [CapabilityStatement](CapabilityStatement-PDSm-GestionnaireDePartageDeDocuments.html) :
+
+| Méthode | Content-Type de la requête |
+|---|---|
+| JSON Patch | `application/json-patch+json` |
+| XML Patch | `application/xml-patch+xml` |
+| FHIRPath Patch | `application/fhir+json` ou `application/fhir+xml` (ressource `Parameters`) |
+{: .grid }
 
 Lorsque toutes les modifications sont traitées, le serveur traite la fiche du document de la même façon qu’au cours d’une opération update créant ainsi une nouvelle version (modification des éléments `meta.versionId` et `meta.lastUpdated`). 
 
@@ -28,20 +35,10 @@ Content-Type: application/json-patch+json
 
 ```json
 [
-    {
-        "op":"replace" ,
-        "path":"/status" ,
-        "value":"current "
-    },
-    {
-        "op":"replace" , 
-        "path":"/securityLabel" , 
-        "value":"restricted"
-    },
-    {   "op":"replace",
-        "path":"/extension[url:”https://interop.esante.gouv.fr/ig/fhir/pdsm/SearchParameter/PDSm-isArchived”]/valueBoolean", 
-        "value":"true"
-    }
+    { "op": "test",    "path": "/securityLabel/0/coding/0/system", "value": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality" },
+    { "op": "replace", "path": "/securityLabel/0/coding/0/code",   "value": "R" },
+    { "op": "test",    "path": "/extension/0/url",                 "value": "https://interop.esante.gouv.fr/ig/fhir/pdsm/StructureDefinition/pdsm-ext-is-archived" },
+    { "op": "replace", "path": "/extension/0/valueBoolean",        "value": true }
 ]
 ```
 
