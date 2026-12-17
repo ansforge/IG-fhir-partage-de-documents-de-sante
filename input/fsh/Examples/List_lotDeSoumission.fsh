@@ -12,7 +12,7 @@ Usage: #example
 
 * subject = Reference(fr-patient-123)
 
-* source = Reference(practitionerrole-example)
+* source = Reference(practitioner-example)
 * source.extension[authorOrg].valueReference = Reference(org-example)
 
 * identifier[uniqueId].value = "urn:uuid:11111111-aaaa-bbbb-cccc-222222222222"
@@ -32,5 +32,7 @@ Usage: #example
 * entry[0].item = Reference(exemple-pdsm-documentreference)
 // * entry[1].item = Reference(Folder/example) TODO
 
-* contained[0] = practitionerrole-example
+* contained[0] = practitioner-example
 * contained[1] = org-example
+// Destinataire du lot (extension PDSmintendedRecipient)
+* contained[2] = practitionerrole-example
