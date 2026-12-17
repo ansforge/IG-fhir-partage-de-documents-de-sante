@@ -29,6 +29,8 @@ Le flux 05-b contient les critères suivants :
 | period | date | Recherche sur le debut et la fin de l'acte |
 | patient | token | Recherche de l'identifiant du patient |
 | author | token | Recherche du praticien par identifiant, nom ou prénom |
+| related | reference | Recherche sur les références liées au document (slice referenceIdList : identifiants de prescription, pointeurs d'imagerie) |
+| related.identifier | token | Recherche sur l'identifiant de la référence liée (ex. accession number, studyInstanceUID) |
 {: .grid }
 
 > \* Paramètre de recherche créé pour le volet PDSm
@@ -70,6 +72,12 @@ Le flux 05-b contient les critères suivants :
 
 ```
 GET http://targetsystem.com/API/DocumentReference?patient.identifier=32659&status=current HTTP/1.1
+```
+
+* Rechercher les ressources de type DocumentReference du patient ayant l’identifiant 32659 et liées à l'accession number XXX (pointeur d'imagerie).
+
+```
+GET http://targetsystem.com/API/DocumentReference?patient.identifier=32659&related.identifier=urn:ihe:iti:xds:2013:accession|XXX HTTP/1.1
 ```
 
 ### Flux 06b : réponse au flux 05-b

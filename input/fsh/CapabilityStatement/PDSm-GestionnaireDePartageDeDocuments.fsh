@@ -158,7 +158,16 @@ Usage: #definition
 * rest.resource[=].searchParam[=].type = #reference
 * rest.resource[=].searchParam[=].documentation = "Représente l'identifiant de l'auteur qui est l'auteur du document."
 
-// Binary resource 
+* rest.resource[=].searchParam[+].name = "related"
+* rest.resource[=].searchParam[=].definition = "http://hl7.org/fhir/SearchParameter/DocumentReference-related"
+* rest.resource[=].searchParam[=].type = #reference
+* rest.resource[=].searchParam[=].documentation = "Ressource ou identifiant lié au document (slice referenceIdList : identifiants de prescription, accession number, studyInstanceUID pour les pointeurs d'imagerie)."
+
+* rest.resource[=].searchParam[+].name = "related.identifier"
+* rest.resource[=].searchParam[=].type = #token
+* rest.resource[=].searchParam[=].documentation = "Recherche sur l'identifiant de la référence liée (context.related.identifier), par exemple related.identifier=urn:ihe:iti:xds:2013:accession|XXX."
+
+// Binary resource
 * rest.resource[+].type = #Binary
 * rest.resource[=].profile = "http://hl7.org/fhir/StructureDefinition/Binary"
 * rest.resource[=].interaction.code = #read
