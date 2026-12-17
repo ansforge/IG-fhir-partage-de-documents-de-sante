@@ -42,8 +42,6 @@ Content-Type: application/json-patch+json
 ]
 ```
 
-JSON Patch et XML Patch désignent les éléments répétables par leur position. Le producteur doit donc connaître l'état courant de la fiche, et peut sécuriser la requête avec des opérations `test` et l'en-tête `If-Match`. Le FHIRPath Patch permet de cibler un élément par son contenu (par exemple `DocumentReference.securityLabel.where(coding.system = '…')`).
-
 ### Flux 04 : résultat de la mise à jour des métadonnées de la fiche
 
 Ce flux retourne le résultat de demande de modification des métadonnées de la fiche. La demande peut être un succès ou un échec.
