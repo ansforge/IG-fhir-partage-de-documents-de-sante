@@ -1,0 +1,1725 @@
+{
+  "date" : "Thu, 17 Dec, 2026 15:08:17 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ans.fhir.fr.pdsm.json",
+    "size" : 16764,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 34,
+      "length" : 13
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 103
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 2137
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 102
+    },
+    {
+      "activity" : "generate2",
+      "start" : 49,
+      "length" : 164
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Binary-6789.json",
+    "size" : 113,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 49,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-a9c10f8a-882d-4000-a280-7150e0aeb478.json",
+    "size" : 851,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 49,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-PDSm-ConsommateurDeDocuments.json",
+    "size" : 11615,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 8
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 58
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 35
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 32
+    },
+    {
+      "activity" : "generate2",
+      "start" : 49,
+      "length" : 90
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 63,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-PDSm-GestionnaireDePartageDeDocuments.json",
+    "size" : 12514,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 8
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 22
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 29
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 95
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-PDSm-ProducteurDeDocuments.json",
+    "size" : 2477,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 18
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 35
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DocumentReference-PDSmSimplifiedExample.json",
+    "size" : 5317,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 1137
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 2129
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 19
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 61
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DocumentReference-exemple-pdsm-documentreference.json",
+    "size" : 7268,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 25
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 516
+    },
+    {
+      "activity" : "generate1",
+      "start" : 45,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 52
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/List-ExampleFolder.json",
+    "size" : 1512,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 4
+    },
+    {
+      "activity" : "loadLists",
+      "start" : 42,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 39
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/List-ExampleSubmissionSet.json",
+    "size" : 6377,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 15
+    },
+    {
+      "activity" : "loadLists",
+      "start" : 42,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 347
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 47
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-org-example.json",
+    "size" : 2168,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 44
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 24
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-fr-patient-123.json",
+    "size" : 316,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 20
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 76,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-practitioner-example.json",
+    "size" : 3861,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 98
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 28
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/PractitionerRole-practitionerrole-example.json",
+    "size" : 1302,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 26
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-DocumentReference-period-end.json",
+    "size" : 707,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 31
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-DocumentReference-period-start.json",
+    "size" : 721,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-List-PatientAsSource.json",
+    "size" : 874,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-List-PractitionerRoleAsSource.json",
+    "size" : 1065,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-List-authorOrg.json",
+    "size" : 649,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-PDSm-isArchived.json",
+    "size" : 714,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 34,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 28
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-comprehensive-document-reference.json",
+    "size" : 27421,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 19
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 27
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 123
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 149
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 888
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 237
+    },
+    {
+      "activity" : "generate2",
+      "start" : 50,
+      "length" : 2378
+    },
+    {
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 878
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 16
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-comprehensive-provide-document-bundle.json",
+    "size" : 3337,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 167
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 70
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 641
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 272
+    },
+    {
+      "activity" : "generate2",
+      "start" : 53,
+      "length" : 1995
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 628
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 76,
+      "length" : 20
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 88,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-ext-intended-recipient.json",
+    "size" : 1693,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 8
+    },
+    {
+      "activity" : "scan",
+      "start" : 35,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 36
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 21
+    },
+    {
+      "activity" : "generate2",
+      "start" : 55,
+      "length" : 201
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 35
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-ext-is-archived.json",
+    "size" : 1728,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 22
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 55,
+      "length" : 167
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-find-documentreferences-comprehensive-response.json",
+    "size" : 1364,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 69
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 140
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 80
+    },
+    {
+      "activity" : "generate2",
+      "start" : 55,
+      "length" : 608
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 109
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-find-lists-response.json",
+    "size" : 1631,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 49
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 25
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 204
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 105
+    },
+    {
+      "activity" : "generate2",
+      "start" : 55,
+      "length" : 746
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 167
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 63,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-folder-comprehensive.json",
+    "size" : 4978,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 20
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 101
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 64
+    },
+    {
+      "activity" : "generate2",
+      "start" : 56,
+      "length" : 506
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 77
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 5
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-simplified-publish.json",
+    "size" : 19167,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 15
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 42
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 33
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 252
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 46,
+      "length" : 125
+    },
+    {
+      "activity" : "generate2",
+      "start" : 57,
+      "length" : 760
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 87
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 88,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-pdsm-submissionset-comprehensive.json",
+    "size" : 11140,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 9
+    },
+    {
+      "activity" : "load",
+      "start" : 34,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 34,
+      "length" : 22
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 169
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 47,
+      "length" : 140
+    },
+    {
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 669
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 80
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 77,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "/input/includes/page-link-list.md",
+    "size" : 6359,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 2155
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 3624,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/data/features.yml",
+    "size" : 185
+  },
+  {
+    "name" : "/input/pagecontent/specifications_fonctionnelles.md",
+    "size" : 7638,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sf_consultation.md",
+    "size" : 3646,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 1009,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/construction_des_flux.md",
+    "size" : 4380,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_recherche_fiche.md",
+    "size" : 5637,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sf_recherche.md",
+    "size" : 14346,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 6881,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_consultation.md",
+    "size" : 1823,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/autres_ressources.md",
+    "size" : 42
+  },
+  {
+    "name" : "/input/pagecontent/securite.md",
+    "size" : 907,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_publication_simplifiee.md",
+    "size" : 6382,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sf_ajout.md",
+    "size" : 12536,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_recherche_lot.md",
+    "size" : 5813,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sf_maj.md",
+    "size" : 4761,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/sf_publication_simplifiee.md",
+    "size" : 7924,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_ajout.md",
+    "size" : 4525,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/equivalences.md",
+    "size" : 7379,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/st_maj.md",
+    "size" : 4144,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 4935,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/PDSm_consultation.svg",
+    "size" : 11573,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/logo-ANS.svg",
+    "size" : 17528
+  },
+  {
+    "name" : "/input/images/construction_flux.png",
+    "size" : 632532,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ci-sis-logo.png",
+    "size" : 61365,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/PDSm_ajout.svg",
+    "size" : 13127
+  },
+  {
+    "name" : "/input/images/PDSm_maj.svg",
+    "size" : 12363,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/PDSm-flux5_6.png",
+    "size" : 49519
+  },
+  {
+    "name" : "/input/images/fonctionnel",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_7.png",
+    "size" : 78480,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_4.png",
+    "size" : 44555
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_15.png",
+    "size" : 29816,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_5.png",
+    "size" : 43946
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_13.png",
+    "size" : 27567,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_11.png",
+    "size" : 33009
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_14.png",
+    "size" : 428018,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_10.png",
+    "size" : 163101
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_3.png",
+    "size" : 46862,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_1.png",
+    "size" : 65097
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_2.png",
+    "size" : 37633,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_6.png",
+    "size" : 127712
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_9.png",
+    "size" : 114544,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_8.png",
+    "size" : 86394
+  },
+  {
+    "name" : "/input/images/fonctionnel/fig_12.png",
+    "size" : 42193,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/PDSm_recherche.svg",
+    "size" : 12802
+  },
+  {
+    "name" : "/input/images/PDSm_publication_simplifiee.svg",
+    "size" : 8794,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/PDSm-flux3_4.png",
+    "size" : 48846
+  },
+  {
+    "name" : "/input/images/PDSm-flux1_2.png",
+    "size" : 33280,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/PDSm-flux1_2.jpg",
+    "size" : 13180
+  },
+  {
+    "name" : "/input/images/PDSm_profiles.svg",
+    "size" : 13199,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 58,
+      "length" : 1
+    }]
+  }]
+}

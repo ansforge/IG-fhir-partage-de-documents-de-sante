@@ -1,0 +1,221 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/pdsm/DocumentReference/doc-old> a fhir:DocumentReference ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "doc-old"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://interop.esante.gouv.fr/ig/fhir/pdsm/StructureDefinition/pdsm-comprehensive-document-reference" ;
+       fhir:index -1 ;
+       fhir:link <https://interop.esante.gouv.fr/ig/fhir/pdsm/StructureDefinition/pdsm-comprehensive-document-reference>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: DocumentReference doc-old</b></p><a name=\"doc-old\"> </a><a name=\"hcdoc-old\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-pdsm-comprehensive-document-reference.html\">PDSm Comprehensive DocumentReference</a></p></div><p><b>masterIdentifier</b>: <a href=\"http://terminology.hl7.org/7.5.0/NamingSystem-uri.html\" title=\"As defined by RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt)(with many schemes defined in many RFCs). For OIDs and UUIDs, use the URN form (urn:oid:(note: lowercase) and urn:uuid:). See http://www.ietf.org/rfc/rfc3001.txt and http://www.ietf.org/rfc/rfc4122.txt &#xD;&#xA;&#xD;&#xA;This oid is used as an identifier II.root to indicate the the extension is an absolute URI (technically, an IRI). Typically, this is used for OIDs and GUIDs. Note that when this OID is used with OIDs and GUIDs, the II.extension should start with urn:oid or urn:uuid: &#xD;&#xA;&#xD;&#xA;Note that this OID is created to aid with interconversion between CDA and FHIR - FHIR uses urn:ietf:rfc:3986 as equivalent to this OID. URIs as identifiers appear more commonly in FHIR.&#xD;&#xA;&#xD;&#xA;This OID may also be used in CD.codeSystem.\">Uniform Resource Identifier (URI)</a>/urn:uuid:44444444-4444-4444-8444-444444444444 (use: usual)</p><p><b>status</b>: Superseded</p><p><b>type</b>: <span title=\"Codes:{http://loinc.org 34133-9}\">Summary of Episode Note</span></p><p><b>category</b>: <span title=\"Codes:{https://mos.esante.gouv.fr/NOS/TRE_A03-ClasseDocument/FHIR/TRE-A03-ClasseDocument 10}\">Compte rendu</span></p><p><b>subject</b>: <a href=\"Patient-fr-patient-123.html\">Martin Claire (official) Male, DoB: 1980-01-15 ( NIR: 180017505600103 (use: official))</a></p><p><b>date</b>: 2025-01-01 10:00:00+0100</p><p><b>author</b>: <a href=\"#hcdoc-old/pract-auteur-replace\">Sophie Leclerc (Identifiant National de Professionnel de Santé: 810101201234 (use: official))</a></p><p><b>authenticator</b>: <a href=\"#hcdoc-old/org-auth-replace\">HOPITAL INTERCOMMUNAL DE LA PRESQU'ILE G (Identification nationale de structure définie par l’ANS dans le CI_SIS: 2264403106)</a></p><p><b>custodian</b>: <a href=\"#hcdoc-old/org-auth-replace\">HOPITAL INTERCOMMUNAL DE LA PRESQU'ILE G (Identification nationale de structure définie par l’ANS dans le CI_SIS: 2264403106)</a></p><p><b>description</b>: Compte rendu de consultation - version initiale (remplacée)</p><p><b>securityLabel</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/v3-Confidentiality N}\">Normal</span></p><blockquote><p><b>content</b></p><h3>Attachments</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>ContentType</b></td><td><b>Language</b></td><td><b>Url</b></td><td><b>Size</b></td><td><b>Hash</b></td><td><b>Title</b></td><td><b>Creation</b></td></tr><tr><td style=\"display: none\">*</td><td>application/pdf</td><td>French (France)</td><td><a href=\"Binary-6789.html\">Binary: application/pdf (16 bytes base64)</a></td><td>345678</td><td><code>2jmj7l5rSw0yVb/vlWAYkK/YBwk=</code></td><td>CR Consultation - Version initiale</td><td>2025-01-01 09:00:00+0100</td></tr></table><p><b>format</b>: <a href=\"https://interop.esante.gouv.fr/terminologies/1.15.0/CodeSystem-TRE-A11-IheFormatCode.html#TRE-A11-IheFormatCode-urn.58ihe.58iti.58xds-sd.58pdf.582008\">TRE_A11_IheFormatCode: urn:ihe:iti:xds-sd:pdf:2008</a> (Document à corps non structuré en Pdf/A-1)</p></blockquote><h3>Contexts</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Period</b></td><td><b>FacilityType</b></td><td><b>PracticeSetting</b></td><td><b>SourcePatientInfo</b></td></tr><tr><td style=\"display: none\">*</td><td>2025-01-01 08:00:00+0100 --&gt; 2025-01-01 10:00:00+0100</td><td><span title=\"Codes:{https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-SecteurActivite SA01}\">Etablissement public de santé</span></td><td><span title=\"Codes:{https://mos.esante.gouv.fr/NOS/TRE_A01-CadreExercice/FHIR/TRE-A01-CadreExercice ETABLISSEMENT}\">Etablissement de santé</span></td><td><a href=\"#hcdoc-old/patient-local-replace\">Martin Claire (official) Male, DoB: 1980-01-15 ( urn:oid:1.2.250.1.213.1.4.8#180017505600103)</a></td></tr></table><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Practitioner #pract-auteur-replace</b></p><a name=\"doc-old/pract-auteur-replace\"> </a><a name=\"hcdoc-old/pract-auteur-replace\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"https://hl7.fr/ig/fhir/core/2.1.0/StructureDefinition-fr-core-practitioner.html\">FR Core Practitioner Profile</a>, <a href=\"https://interop.esante.gouv.fr/ig/fhir/annuaire/1.1.0/StructureDefinition-as-practitioner.html\">AS Practitioner Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Sophie Leclerc (Identifiant National de Professionnel de Santé: 810101201234 (use: official))</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Record is active\">Active:</td><td colspan=\"3\">true</td></tr></table></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Organization #org-auth-replace</b></p><a name=\"doc-old/org-auth-replace\"> </a><a name=\"hcdoc-old/org-auth-replace\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"https://interop.esante.gouv.fr/ig/fhir/annuaire/1.1.0/StructureDefinition-as-organization.html\">AS Organization Profile</a>, <a href=\"https://hl7.fr/ig/fhir/core/2.1.0/StructureDefinition-fr-core-organization.html\">FR Core Organization Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">HOPITAL INTERCOMMUNAL DE LA PRESQU'ILE G (Identification nationale de structure définie par l’ANS dans le CI_SIS: 2264403106)</p><hr/></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Patient #patient-local-replace</b></p><a name=\"doc-old/patient-local-replace\"> </a><a name=\"hcdoc-old/patient-local-replace\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"https://hl7.fr/ig/fhir/core/2.1.0/StructureDefinition-fr-core-patient.html\">FR Core Patient Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Martin Claire (official) Male, DoB: 1980-01-15 ( urn:oid:1.2.250.1.213.1.4.8#180017505600103)</p><hr/></blockquote></div>"
+  ] ;
+  fhir:DomainResource.contained [
+     a fhir:Practitioner ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "pract-auteur-replace" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner" ;
+         fhir:index -1 ;
+         fhir:link <https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner>
+       ], [
+         fhir:value "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-practitioner" ;
+         fhir:index -1 ;
+         fhir:link <https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-practitioner>
+       ]
+     ] ;
+     fhir:Practitioner.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.use [ fhir:value "official" ] ;
+       fhir:Identifier.type [
+         fhir:CodeableConcept.coding [
+           fhir:index -1 ;
+           fhir:Coding.system [ fhir:value "https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "IDNPS" ]
+         ]
+       ] ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.71.4.2.1" ] ;
+       fhir:Identifier.value [ fhir:value "810101201234" ]
+     ] ;
+     fhir:Practitioner.active [ fhir:value "true"^^xsd:boolean ] ;
+     fhir:Practitioner.name [
+       fhir:index -1 ;
+       fhir:HumanName.family [ fhir:value "Leclerc" ] ;
+       fhir:HumanName.given [
+         fhir:value "Sophie" ;
+         fhir:index -1
+       ] ;
+       fhir:HumanName.prefix [
+         fhir:value "MME" ;
+         fhir:index -1
+       ] ;
+       fhir:HumanName.suffix [
+         fhir:value "DR" ;
+         fhir:index -1
+       ]
+     ]
+  ], [
+     a fhir:Organization ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "org-auth-replace" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-organization" ;
+         fhir:index -1 ;
+         fhir:link <https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-organization>
+       ], [
+         fhir:value "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-organization" ;
+         fhir:index -1 ;
+         fhir:link <https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-organization>
+       ]
+     ] ;
+     fhir:Organization.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.type [
+         fhir:CodeableConcept.coding [
+           fhir:index -1 ;
+           fhir:Coding.system [ fhir:value "https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "IDNST" ]
+         ]
+       ] ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.71.4.2.2" ] ;
+       fhir:Identifier.value [ fhir:value "2264403106" ]
+     ] ;
+     fhir:Organization.name [ fhir:value "HOPITAL INTERCOMMUNAL DE LA PRESQU'ILE G" ]
+  ], [
+     a fhir:Patient ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "patient-local-replace" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-patient" ;
+         fhir:index -1 ;
+         fhir:link <https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-patient>
+       ]
+     ] ;
+     fhir:Patient.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.213.1.4.8" ] ;
+       fhir:Identifier.value [ fhir:value "180017505600103" ]
+     ] ;
+     fhir:Patient.name [
+       fhir:index -1 ;
+       fhir:HumanName.use [ fhir:value "official" ] ;
+       fhir:HumanName.family [ fhir:value "Claire" ] ;
+       fhir:HumanName.given [
+         fhir:value "Martin" ;
+         fhir:index -1
+       ]
+     ] ;
+     fhir:Patient.gender [ fhir:value "male" ] ;
+     fhir:Patient.birthDate [ fhir:value "1980-01-15"^^xsd:date ]
+  ] ;
+  fhir:DocumentReference.masterIdentifier [
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:44444444-4444-4444-8444-444444444444" ]
+  ] ;
+  fhir:DocumentReference.status [ fhir:value "superseded"] ;
+  fhir:DocumentReference.type [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:34133-9 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "34133-9" ]
+     ]
+  ] ;
+  fhir:DocumentReference.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://mos.esante.gouv.fr/NOS/TRE_A03-ClasseDocument/FHIR/TRE-A03-ClasseDocument" ] ;
+       fhir:Coding.code [ fhir:value "10" ] ;
+       fhir:Coding.display [ fhir:value "Compte rendu" ]
+     ]
+  ] ;
+  fhir:DocumentReference.subject [
+     fhir:link <https://interop.esante.gouv.fr/ig/fhir/pdsm/Patient/fr-patient-123> ;
+     fhir:Reference.reference [ fhir:value "Patient/fr-patient-123" ]
+  ] ;
+  fhir:DocumentReference.date [ fhir:value "2025-01-01T10:00:00+01:00"^^xsd:dateTime] ;
+  fhir:DocumentReference.author [
+     fhir:index -1 ;
+     fhir:Reference.reference [ fhir:value "#pract-auteur-replace" ]
+  ] ;
+  fhir:DocumentReference.authenticator [
+     fhir:Reference.reference [ fhir:value "#org-auth-replace" ]
+  ] ;
+  fhir:DocumentReference.custodian [
+     fhir:Reference.reference [ fhir:value "#org-auth-replace" ]
+  ] ;
+  fhir:DocumentReference.description [ fhir:value "Compte rendu de consultation - version initiale (remplacée)"] ;
+  fhir:DocumentReference.securityLabel [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-Confidentiality" ] ;
+       fhir:Coding.code [ fhir:value "N" ] ;
+       fhir:Coding.display [ fhir:value "Normal" ]
+     ]
+  ] ;
+  fhir:DocumentReference.content [
+     fhir:index -1 ;
+     fhir:DocumentReference.content.attachment [
+       fhir:Attachment.contentType [ fhir:value "application/pdf" ] ;
+       fhir:Attachment.language [ fhir:value "fr-FR" ] ;
+       fhir:Attachment.url [ fhir:value "Binary/6789" ] ;
+       fhir:Attachment.size [ fhir:value "345678"^^xsd:nonNegativeInteger ] ;
+       fhir:Attachment.hash [ fhir:value "2jmj7l5rSw0yVb/vlWAYkK/YBwk="^^xsd:base64Binary ] ;
+       fhir:Attachment.title [ fhir:value "CR Consultation - Version initiale" ] ;
+       fhir:Attachment.creation [ fhir:value "2025-01-01T09:00:00+01:00"^^xsd:dateTime ]
+     ] ;
+     fhir:DocumentReference.content.format [
+       fhir:Coding.system [ fhir:value "https://mos.esante.gouv.fr/NOS/TRE_A11-IheFormatCode/FHIR/TRE-A11-IheFormatCode" ] ;
+       fhir:Coding.code [ fhir:value "urn:ihe:iti:xds-sd:pdf:2008" ]
+     ]
+  ] ;
+  fhir:DocumentReference.context [
+     fhir:DocumentReference.context.period [
+       fhir:Period.start [ fhir:value "2025-01-01T08:00:00+01:00"^^xsd:dateTime ] ;
+       fhir:Period.end [ fhir:value "2025-01-01T10:00:00+01:00"^^xsd:dateTime ]
+     ] ;
+     fhir:DocumentReference.context.facilityType [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-SecteurActivite" ] ;
+         fhir:Coding.code [ fhir:value "SA01" ] ;
+         fhir:Coding.display [ fhir:value "Etablissement public de santé" ]
+       ]
+     ] ;
+     fhir:DocumentReference.context.practiceSetting [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://mos.esante.gouv.fr/NOS/TRE_A01-CadreExercice/FHIR/TRE-A01-CadreExercice" ] ;
+         fhir:Coding.code [ fhir:value "ETABLISSEMENT" ] ;
+         fhir:Coding.display [ fhir:value "Etablissement de santé" ]
+       ]
+     ] ;
+     fhir:DocumentReference.context.sourcePatientInfo [
+       fhir:Reference.reference [ fhir:value "#patient-local-replace" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/pdsm/DocumentReference/doc-old.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+
