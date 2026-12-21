@@ -22,7 +22,7 @@ Usage: #example
 
 * custodian = Reference(org-example)
 
-* author[0] = Reference(practitionerrole-example)
+* author[0] = Reference(practitioner-example)
 * authenticator = Reference(practitionerrole-example)
 
 * description = "Compte rendu de passage aux urgences."

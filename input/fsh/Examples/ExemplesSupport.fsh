@@ -16,10 +16,17 @@ Alias: $TRE-R02-SecteurActivite = https://mos.esante.gouv.fr/NOS/TRE_R02-Secteur
 Alias: $fr-core-cs-v2-0203 = https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203
 Alias: $fr-core-cs-v2-3307 = https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-3307
 
+Alias: $patient-birthPlace = http://hl7.org/fhir/StructureDefinition/patient-birthPlace
+Alias: $fr-core-patient-birth-list-given-name = https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-patient-birth-list-given-name
+Alias: $fr-core-address-insee-code = https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-address-insee-code
+Alias: $TRE-R13-CommuneOM = https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM
+Alias: $fr-core-identity-reliability = https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-identity-reliability
+Alias: $fr-core-cs-v2-0445 = https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0445
+
 Instance: practitioner-example
 InstanceOf: Practitioner
 Usage: #example
-* meta.lastUpdated = "2025-04-28T18:19:26.335+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-practitioner"
@@ -64,8 +71,7 @@ Usage: #example
 Instance: practitionerrole-example
 InstanceOf: PractitionerRole
 Usage: #example
-* meta.versionId = "1"
-* meta.lastUpdated = "2025-04-28T18:19:34.908+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-practitioner-role"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-practitionerrole"
@@ -87,8 +93,7 @@ Usage: #example
 * meta.extension.url = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-ext-data-trace"
 * meta.extension.extension.url = "systeme-information"
 * meta.extension.extension.valueCode = #CG
-* meta.versionId = "1"
-* meta.lastUpdated = "2025-04-28T19:35:45.507+02:00"
+// Pas de meta.versionId ni meta.lastUpdated : cette ressource est utilisée en contained (invariant dom-4)
 * meta.source = "https://annuaire.sante.fr"
 * meta.profile[0] = "https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-organization"
 * meta.profile[+] = "https://interop.esante.gouv.fr/ig/fhir/annuaire/StructureDefinition/as-dp-organization"
@@ -112,13 +117,48 @@ Usage: #example
 
 
 Instance: fr-patient-123
+InstanceOf: FRCorePatientINSProfile
+Description: "Patient avec identité INS qualifiée (généré à l'aide de l'IA)"
+Usage: #example
+
+// Matricule INS (NIR) — traits stricts obligatoires de l'INS (art. R.1111-8-6 CSP)
+* identifier[INS-NIR].use = #official
+* identifier[INS-NIR].type = $fr-core-cs-v2-0203#INS-NIR "NIR"
+* identifier[INS-NIR].system = "urn:oid:1.2.250.1.213.1.4.8"
+* identifier[INS-NIR].value = "180017505600103"
+
+// Nom de naissance et prénoms de naissance (use = official)
+* name[officialName].use = #official
+* name[officialName].family = "Claire"
+* name[officialName].given = "Martin"
+* name[officialName].extension[$fr-core-patient-birth-list-given-name].valueString = "Martin"
+
+// Sexe et date de naissance
+* gender = #male
+* birthDate = "1980-01-15"
+
+// Fiabilité de l'identité (obligatoire — identité validée via INSi)
+* extension[$fr-core-identity-reliability]
+  * extension[identityStatus].valueCoding = $fr-core-cs-v2-0445#VALI "Identité validée"
+
+// Lieu de naissance (COG — obligatoire depuis v1.7)
+* extension[$patient-birthPlace].valueAddress.city = "Paris"
+* extension[$patient-birthPlace].valueAddress.extension[$fr-core-address-insee-code].valueCoding.system = $TRE-R13-CommuneOM
+* extension[$patient-birthPlace].valueAddress.extension[$fr-core-address-insee-code].valueCoding.code = #75056
+
+
+// Patient tel que connu du producteur (snapshot local), contained dans DocumentReference.context.sourcePatientInfo
+// (aggregation = contained imposée par IHE MHD Comprehensive DocumentReference)
+Instance: patient-local-example
 InstanceOf: FRCorePatientProfile
-Usage:  #example
+Usage: #inline
+* identifier[0].system = "urn:oid:1.2.250.1.213.1.4.8"
+* identifier[0].value = "180017505600103"
+* name[0].use = #official
 * name[0].family = "Claire"
 * name[0].given = "Martin"
 * gender = #male
 * birthDate = "1980-01-15"
-
 
 
 Instance: 6789

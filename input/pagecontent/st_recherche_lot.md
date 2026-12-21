@@ -27,12 +27,13 @@ Le flux 05-a contient les critères suivants :
 | [authorOrg](SearchParameter-PDSm-List-authorOrg.html)* | reference | Référence vers l'auteur source |
 | patient.identifier | token | Recherche sur l'identifiant du subject lorqu'il fait reference à une ressource Patient. Le search Parameter `patient` étant déjà restreint à Patient dans sa [définition](https://hl7.org/fhir/R4/list.html#search) |
 | code | token | Recherche sur le cas d'utilisation de la ressource List |
-| source:Patient.given <br/> source:PractitionerRole.name  | string | Recherche sur le prénom de la personne (praticien ou patient) à l'origine du document |
-| source:Patient.family <br/> source:PractitionerRole.name | string   | Recherche sur le nom de famille de la personne (praticien ou patient) à l'origine du document |
+| source:Patient.given <br/> source:Practitioner.given*** <br/> source:PractitionerRole.name  | string | Recherche sur le prénom de la personne (praticien ou patient) à l'origine du document |
+| source:Patient.family <br/> source:Practitioner.family*** <br/> source:PractitionerRole.name | string   | Recherche sur le nom de famille de la personne (praticien ou patient) à l'origine du document |
 {: .grid }
 
 > \* Paramètre de recherche créé pour le volet PDSm
 > \** Paramètre de recherche défini dans [MHD](https://profiles.ihe.net/ITI/MHD/artifacts.html#behavior-search-parameters)
+> \*** Recherche native : paramètres `source.given` / `source.family` de la transaction [ITI-66](https://profiles.ihe.net/ITI/MHD/4.2.3/ITI-66.html), s'appuyant sur les paramètres FHIR [List-source](https://hl7.org/fhir/R4/list.html#search) et [individual-given / individual-family](https://hl7.org/fhir/R4/practitioner.html#search)
 
 
 <div style="width: 65%">
