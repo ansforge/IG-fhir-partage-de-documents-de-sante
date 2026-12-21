@@ -12,6 +12,11 @@ Usage: #definition
 * fhirVersion = #4.0.1
 * format[0] = #xml
 * format[+] = #json
+// Flux 03 : le choix de la méthode de patch est laissé au producteur, le gestionnaire accepte les trois (JSON Patch, XML Patch, FHIRPath Patch)
+* patchFormat[0] = #application/json-patch+json
+* patchFormat[+] = #application/xml-patch+xml
+* patchFormat[+] = #application/fhir+json
+* patchFormat[+] = #application/fhir+xml
 * implementationGuide = "https://interop.esante.gouv.fr/ig/fhir/pdsm/ImplementationGuide/ans.fhir.fr.pdsm"
 * rest.mode = #server
 * rest.documentation = "Il s’agit d’un système d’information ou d’un composant d'un système d’information qui stocke, classe et archive les documents d’un dossier patient."
